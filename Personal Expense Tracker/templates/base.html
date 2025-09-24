@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Expense Tracker</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <style>.over{color:#b00020;font-weight:600}</style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Personal Expense Tracker</h1>
+      <nav>
+        <a href="/">Dashboard</a>
+        <a href="/upload/">Upload CSV</a>
+        <a href="/categories/">Categories</a>
+      </nav>
+    </header>
+    <section>
+      {% block content %}{% endblock %}
+    </section>
+  </main>
+</body>
+</html>
